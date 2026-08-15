@@ -14,7 +14,7 @@ pwd  Pfad zum "Standort"
 
 clear  Bildschirm löschen
 
-ls  gibt den Verzeichnisinhalt aus
+ls  gibt den Verzeichnisinhalt aus, -a für versteckte Dateien
 
 touch  Datei erstellen, Bsp. touch datei.txt
 rm     Datei löschen
